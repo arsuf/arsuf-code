@@ -1,0 +1,37 @@
+# 编译产物 / 二进制文件
+arsuf
+arsuf-code
+main
+claude-go
+*.exe
+
+# 测试产生的临时文件
+hello
+hello.cpp
+calculator
+calculator.cpp
+simple_calculator
+simple_calculator.cpp
+oop_calculator
+oop_calculator.cpp
+test_calculator.sh
+check_env.py
+run_test.py
+test_astropy_issue.py
+README_CALCULATOR.md
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Go
+vendor/
+
+# 会话数据
+.arsuf/
